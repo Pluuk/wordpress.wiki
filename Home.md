@@ -1,5 +1,3 @@
-# Modernize WordPress
-
 This project aims to modernize WordPress development.
 
 ## Features
